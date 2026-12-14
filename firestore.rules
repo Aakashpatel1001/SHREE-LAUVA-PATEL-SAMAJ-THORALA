@@ -1,0 +1,47 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Checks whether the signed-in user's UID is listed in the `admins` collection.
+    function isAdmin() {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+
+    // Only allow a signed-in user to read their own `admins` record.
+    // Creating/editing admins is blocked from the app (add admins in Firebase Console).
+    match /admins/{userId} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+      allow write: if false;
+    }
+
+    // Public read for all Samaj content; only listed admins can add/edit/delete.
+    match /{collection}/{document} {
+      allow read: if collection in [
+        'samaj_info',
+        'team',
+        'events',
+        'gallery',
+        'donations',
+        'transactions',
+        'notices',
+        'vadi'
+      ];
+      allow write: if collection in [
+        'samaj_info',
+        'team',
+        'events',
+        'gallery',
+        'donations',
+        'transactions',
+        'notices',
+        'vadi'
+      ] && isAdmin();
+    }
+
+    // Deny access to any other unknown path.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
