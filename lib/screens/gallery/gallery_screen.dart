@@ -7,7 +7,6 @@ import '../../models/gallery_album_model.dart';
 import '../../providers/locale_provider.dart';
 import '../../services/firestore_service.dart';
 import '../../widgets/empty_state_widget.dart';
-import '../../widgets/language_switch_button.dart';
 import '../../widgets/samaj_network_image.dart';
 import '../../widgets/shimmer_loading.dart';
 
@@ -26,7 +25,6 @@ class GalleryScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text(l10n.photoGallery),
-        actions: const [LanguageSwitchButton()],
       ),
       body: StreamBuilder<List<GalleryAlbumModel>>(
         stream: service.watchGallery(),
@@ -154,7 +152,6 @@ class AlbumPhotosScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text(album.title(isEnglish)),
-        actions: const [LanguageSwitchButton()],
       ),
       body: album.imageUrls.isEmpty
           ? EmptyStateWidget(

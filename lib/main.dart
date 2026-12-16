@@ -9,6 +9,7 @@ import 'core/constants/app_colors.dart';
 import 'core/theme/app_theme.dart';
 import 'firebase_options.dart';
 import 'l10n/app_localizations.dart';
+import 'providers/app_preferences_provider.dart';
 import 'providers/locale_provider.dart';
 import 'screens/home/main_shell.dart';
 
@@ -20,9 +21,11 @@ Future<void> main() async {
   await initializeDateFormatting('gu_IN');
   await initializeDateFormatting('en_IN');
 
-  // Load saved language preference (defaults to Gujarati 'gu').
+  // Load saved language & user preferences (defaults to Gujarati 'gu').
   final localeProvider = LocaleProvider();
   await localeProvider.loadSavedLocale();
+  final appPrefsProvider = AppPreferencesProvider();
+  await appPrefsProvider.loadPreferences();
 
   // Connect Firebase only if Step 2 (FlutterFire CLI) has been completed.
   var firebaseReady = false;
@@ -49,6 +52,9 @@ Future<void> main() async {
     MultiProvider(
       providers: [
         ChangeNotifierProvider<LocaleProvider>.value(value: localeProvider),
+        ChangeNotifierProvider<AppPreferencesProvider>.value(
+          value: appPrefsProvider,
+        ),
       ],
       child: SamajApp(firebaseReady: firebaseReady),
     ),
@@ -63,6 +69,7 @@ class SamajApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final localeProvider = context.watch<LocaleProvider>();
+    final fontScale = context.watch<AppPreferencesProvider>().fontScale;
 
     return MaterialApp(
       onGenerateTitle: (context) => AppLocalizations.of(context)!.appTitle,
@@ -71,6 +78,18 @@ class SamajApp extends StatelessWidget {
       supportedLocales: AppLocalizations.supportedLocales,
       localizationsDelegates: AppLocalizations.localizationsDelegates,
       theme: AppTheme.lightTheme,
+      builder: (context, child) {
+        final mediaQuery = MediaQuery.of(context);
+        final currentScale = mediaQuery.textScaler.scale(1.0);
+        return MediaQuery(
+          data: mediaQuery.copyWith(
+            textScaler: TextScaler.linear(
+              (currentScale * fontScale).clamp(0.85, 1.8),
+            ),
+          ),
+          child: child ?? const SizedBox.shrink(),
+        );
+      },
       home: SplashScreen(firebaseReady: firebaseReady),
     );
   }

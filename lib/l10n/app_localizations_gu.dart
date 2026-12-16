@@ -438,4 +438,205 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get manageNotices => 'સૂચનાઓ';
+
+  @override
+  String get booking => 'બુકિંગ';
+
+  @override
+  String get profile => 'પ્રોફાઇલ';
+
+  @override
+  String get communitySections => 'અન્ય તમામ વિભાગો';
+
+  @override
+  String get latestNews => 'તાજેતરના સમાચાર અને સૂચનાઓ';
+
+  @override
+  String get quickServices => 'ઝડપી સેવાઓ';
+
+  @override
+  String get newBadge => 'નવું';
+
+  @override
+  String get samajHighlights => 'સમાજની ઝલક';
+
+  @override
+  String get needHelpTitle => 'વાડી બુકિંગ કે મદદ જોઈએ છે?';
+
+  @override
+  String get needHelpSubtitle => 'સમિતિનો સંપર્ક કરો અથવા કાર્યાલયની વિગત જુઓ';
+
+  @override
+  String get homeBhavanTitle => 'સમાજ ભવન અને વાડી, થોરાળા';
+
+  @override
+  String get homeBhavanSubtitle => 'સામાજિક પ્રસંગો અને એકતાનું સ્થળ';
+
+  @override
+  String get editProfile => 'પ્રોફાઇલ સુધારો';
+
+  @override
+  String get fullName => 'પૂરું નામ';
+
+  @override
+  String get mobileNumber => 'મોબાઇલ નંબર';
+
+  @override
+  String get villageName => 'ગામ';
+
+  @override
+  String get bloodGroupOptional => 'બ્લડ ગ્રુપ (વૈકલ્પિક)';
+
+  @override
+  String get emailOptional => 'ઈમેલ (વૈકલ્પિક)';
+
+  @override
+  String get photoUrlOptional => 'પ્રોફાઇલ ફોટો લિંક (વૈકલ્પિક)';
+
+  @override
+  String get profileUpdated => 'પ્રોફાઇલ અપડેટ થઈ ગઈ';
+
+  @override
+  String get myAccountSection => 'મારું એકાઉન્ટ';
+
+  @override
+  String get myBookings => 'મારું બુકિંગ';
+
+  @override
+  String get myBookingsSubtitle => 'વાડી બુકિંગ વિનંતી અને વિગત';
+
+  @override
+  String get familyMembers => 'પરિવારના સભ્યો';
+
+  @override
+  String get familyMembersSubtitle => 'પરિવારની યાદી ઉમેરો અને મેનેજ કરો';
+
+  @override
+  String get addBooking => 'નવું બુકિંગ ઉમેરો';
+
+  @override
+  String get bookingPurpose => 'પ્રસંગ / હેતુ';
+
+  @override
+  String get hallSectionLabel => 'હોલ / વિભાગ';
+
+  @override
+  String get bookingStatusConfirmed => 'મંજૂર';
+
+  @override
+  String get bookingStatusPending => 'પ્રક્રિયામાં';
+
+  @override
+  String get noBookingsYet => 'હજી કોઈ બુકિંગ નોંધાયેલ નથી';
+
+  @override
+  String get addFamilyMember => 'સભ્ય ઉમેરો';
+
+  @override
+  String get relationLabel => 'સંબંધ (દા.ત. પત્ની, પુત્ર, પિતા)';
+
+  @override
+  String get noFamilyMembersYet => 'હજી કોઈ પરિવારના સભ્ય ઉમેરેલ નથી';
+
+  @override
+  String get notificationsSection => 'નોટિફિકેશન સેટિંગ્સ';
+
+  @override
+  String get allNotifications => 'બધી સૂચનાઓ';
+
+  @override
+  String get allNotificationsSub => 'એપની તમામ સૂચનાઓ ચાલુ અથવા બંધ કરો';
+
+  @override
+  String get eventNotifications => 'કાર્યક્રમ અપડેટ્સ';
+
+  @override
+  String get noticeNotifications => 'સમાજ સૂચનાઓ';
+
+  @override
+  String get bookingNotifications => 'બુકિંગ અપડેટ્સ';
+
+  @override
+  String get fontSizeSection => 'અક્ષરનું કદ (ફોન્ટ)';
+
+  @override
+  String get fontScaleSmall => 'નાનું';
+
+  @override
+  String get fontScaleNormal => 'સામાન્ય';
+
+  @override
+  String get fontScaleLarge => 'મોટું';
+
+  @override
+  String get fontScaleExtraLarge => 'ખૂબ મોટું';
+
+  @override
+  String get fontPreviewText =>
+      'શ્રી લેઉવા પટેલ સમાજ થોરાળા — વાંચવા માટે આરામદાયક અક્ષર';
+
+  @override
+  String get appMoreSection => 'એપ અને કાયદેસર માહિતી';
+
+  @override
+  String get shareApp => 'એપ શેર કરો';
+
+  @override
+  String get shareAppSub => 'સમાજના પરિવારોને આ એપ મોકલો';
+
+  @override
+  String get shareAppMessage =>
+      'શ્રી લેઉવા પટેલ સમાજ થોરાળાની સત્તાવાર મોબાઇલ એપ ડાઉનલોડ કરો અને સમાજના સમાચાર, કાર્યક્રમો, વાડી બુકિંગ તેમજ દાનની પારદર્શક માહિતી મેળવો.';
+
+  @override
+  String get copiedToClipboard => 'શેર મેસેજ કોપી થઈ ગયો છે';
+
+  @override
+  String get rateApp => 'એપને રેટિંગ આપો';
+
+  @override
+  String get rateAppSub => 'તમારો અમૂલ્ય પ્રતિભાવ આપો';
+
+  @override
+  String get rateAppQuestion => 'તમને અમારી સમાજ એપ કેવી લાગી?';
+
+  @override
+  String get thankYouRating => 'તમારા રેટિંગ બદલ આભાર!';
+
+  @override
+  String get submit => 'મોકલો';
+
+  @override
+  String get privacyPolicy => 'ગોપનીયતા નીતિ';
+
+  @override
+  String get privacyPolicySub => 'તમારી માહિતીની સુરક્ષા અને નિયમો';
+
+  @override
+  String get privacyPolicyUpdated => 'છેલ્લું અપડેટ: ડિસેમ્બર ૨૦૨૬';
+
+  @override
+  String get privacyPolicyContent =>
+      '૧. વ્યક્તિગત માહિતી:\nતમારું નામ, મોબાઇલ નંબર, ગામ, બ્લડ ગ્રુપ, ઈમેલ અને પરિવારના સભ્યોની વિગતો ફક્ત તમારા ઉપકરણમાં (લોકલ સ્ટોરેજ) સુરક્ષિત રાખવામાં આવે છે.\n\n૨. સમાજનો ડેટા અને સુરક્ષા:\nકાર્યક્રમો, દાન, સૂચનાઓ અને વાડીની માહિતી Google Firebase દ્વારા સુરક્ષિત રીતે બતાવવામાં આવે છે. સામાન્ય સભ્યો માટે કોઈ ફરજિયાત લોગિન નથી.\n\n૩. બુકિંગ અને સંપર્ક:\nકૉલ, વ્હોટ્સએપ અથવા ગૂગલ મેપ્સ બટન દબાવતા ફક્ત તમારા ઉપકરણની સત્તાવાર એપ્લિકેશન ખુલે છે.\n\n૪. સંપર્ક:\nકોઈ પણ પ્રશ્ન માટે સમિતિના \'સંપર્ક\' વિભાગમાં જઈને અમારો સંપર્ક કરી શકો છો.';
+
+  @override
+  String get notificationsNew => 'નવી';
+
+  @override
+  String get notificationsEarlier => 'અગાઉની';
+
+  @override
+  String get markAllRead => 'બધી વાંચી';
+
+  @override
+  String get allCaughtUpTitle => 'બધી સૂચનાઓ વાંચી લીધી છે';
+
+  @override
+  String get noEarlierNotifications => 'હજી કોઈ જૂની સૂચના નથી';
+
+  @override
+  String get viewEarlierNotifications => 'અગાઉની સૂચનાઓ જુઓ';
+
+  @override
+  String get allMarkedReadSnack => 'બધી સૂચનાઓ વાંચેલી માર્ક થઈ ગઈ';
 }

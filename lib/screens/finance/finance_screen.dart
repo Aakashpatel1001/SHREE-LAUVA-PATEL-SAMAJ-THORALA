@@ -10,7 +10,6 @@ import '../../models/transaction_model.dart';
 import '../../providers/locale_provider.dart';
 import '../../services/firestore_service.dart';
 import '../../widgets/empty_state_widget.dart';
-import '../../widgets/language_switch_button.dart';
 import '../../widgets/shimmer_loading.dart';
 
 /// Screen 9: Income & Expense — Monthly/Yearly reports, totals, balance & chart.
@@ -37,7 +36,6 @@ class _FinanceScreenState extends State<FinanceScreen> {
     return Scaffold(
       appBar: AppBar(
         title: Text(l10n.incomeExpense),
-        actions: const [LanguageSwitchButton()],
       ),
       body: StreamBuilder<List<TransactionModel>>(
         stream: service.watchTransactions(),

@@ -8,7 +8,6 @@ import '../../models/team_member_model.dart';
 import '../../providers/locale_provider.dart';
 import '../../services/firestore_service.dart';
 import '../../widgets/empty_state_widget.dart';
-import '../../widgets/language_switch_button.dart';
 import '../../widgets/samaj_network_image.dart';
 import '../../widgets/shimmer_loading.dart';
 
@@ -27,7 +26,6 @@ class TeamScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text(l10n.committeeTeam),
-        actions: const [LanguageSwitchButton()],
       ),
       body: StreamBuilder<List<TeamMemberModel>>(
         stream: service.watchTeam(),

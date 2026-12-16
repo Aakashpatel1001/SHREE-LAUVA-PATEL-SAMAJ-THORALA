@@ -8,15 +8,19 @@ import '../../models/vadi_model.dart';
 import '../../providers/locale_provider.dart';
 import '../../services/firestore_service.dart';
 import '../../widgets/empty_state_widget.dart';
-import '../../widgets/language_switch_button.dart';
 import '../../widgets/samaj_network_image.dart';
 import '../../widgets/shimmer_loading.dart';
 
 /// Screen 7: Vadi Details — photos, address, Maps button, booking rules, charges & contact.
 class VadiScreen extends StatelessWidget {
-  const VadiScreen({super.key, required this.firebaseReady});
+  const VadiScreen({
+    super.key,
+    required this.firebaseReady,
+    this.showAppBar = true,
+  });
 
   final bool firebaseReady;
+  final bool showAppBar;
 
   @override
   Widget build(BuildContext context) {
@@ -24,12 +28,7 @@ class VadiScreen extends StatelessWidget {
     final isEnglish = context.watch<LocaleProvider>().isEnglish;
     final service = FirestoreService(firebaseReady: firebaseReady);
 
-    return Scaffold(
-      appBar: AppBar(
-        title: Text(l10n.vadiDetails),
-        actions: const [LanguageSwitchButton()],
-      ),
-      body: StreamBuilder<VadiModel>(
+    final body = StreamBuilder<VadiModel>(
         stream: service.watchVadi(),
         builder: (context, snapshot) {
           if (snapshot.connectionState == ConnectionState.waiting &&
@@ -251,7 +250,15 @@ class VadiScreen extends StatelessWidget {
             ],
           );
         },
+      );
+
+    if (!showAppBar) return body;
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(l10n.vadiDetails),
       ),
+      body: body,
     );
   }
 }

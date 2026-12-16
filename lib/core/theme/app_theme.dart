@@ -7,7 +7,9 @@ import '../constants/app_colors.dart';
 class AppTheme {
   AppTheme._();
 
-  static ThemeData get lightTheme {
+  static final ThemeData lightTheme = _buildLightTheme();
+
+  static ThemeData _buildLightTheme() {
     final colorScheme = ColorScheme.fromSeed(
       seedColor: AppColors.primarySaffron,
       primary: AppColors.primarySaffron,
@@ -80,11 +82,10 @@ class AppTheme {
       ),
       cardTheme: CardThemeData(
         color: AppColors.cardSurface,
-        elevation: 2,
-        shadowColor: Colors.black.withValues(alpha: 0.08),
+        elevation: 0,
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(16),
-          side: const BorderSide(color: AppColors.borderWarm, width: 0.8),
+          side: const BorderSide(color: AppColors.borderWarm, width: 1.1),
         ),
         margin: const EdgeInsets.symmetric(vertical: 6),
       ),

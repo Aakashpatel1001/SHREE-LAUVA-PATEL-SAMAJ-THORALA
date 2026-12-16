@@ -8,7 +8,6 @@ import '../../models/donation_model.dart';
 import '../../providers/locale_provider.dart';
 import '../../services/firestore_service.dart';
 import '../../widgets/empty_state_widget.dart';
-import '../../widgets/language_switch_button.dart';
 import '../../widgets/shimmer_loading.dart';
 
 /// Screen 8: Donations — Total amount banner, search bar, year filter & donor list.
@@ -292,7 +291,6 @@ class _DonationsScreenState extends State<DonationsScreen> {
     return Scaffold(
       appBar: AppBar(
         title: Text(l10n.donations),
-        actions: const [LanguageSwitchButton()],
       ),
       body: body,
     );

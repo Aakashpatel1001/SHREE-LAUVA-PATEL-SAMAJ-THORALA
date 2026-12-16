@@ -7,7 +7,6 @@ import '../../models/samaj_info_model.dart';
 import '../../providers/locale_provider.dart';
 import '../../services/firestore_service.dart';
 import '../../widgets/empty_state_widget.dart';
-import '../../widgets/language_switch_button.dart';
 import '../../widgets/shimmer_loading.dart';
 
 /// Screen 3: About Samaj — History Timeline, Mission, and Rules/Bylaws.
@@ -25,7 +24,6 @@ class AboutSamajScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text(l10n.aboutSamaj),
-        actions: const [LanguageSwitchButton()],
       ),
       body: StreamBuilder<SamajInfoModel>(
         stream: service.watchSamajInfo(),

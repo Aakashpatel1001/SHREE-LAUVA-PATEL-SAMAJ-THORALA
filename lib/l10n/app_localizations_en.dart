@@ -440,4 +440,206 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get manageNotices => 'Notices';
+
+  @override
+  String get booking => 'Booking';
+
+  @override
+  String get profile => 'Profile';
+
+  @override
+  String get communitySections => 'All Samaj Options';
+
+  @override
+  String get latestNews => 'Latest News & Notices';
+
+  @override
+  String get quickServices => 'Quick Access';
+
+  @override
+  String get newBadge => 'NEW';
+
+  @override
+  String get samajHighlights => 'Community Highlights';
+
+  @override
+  String get needHelpTitle => 'Need Vadi Booking or Help?';
+
+  @override
+  String get needHelpSubtitle =>
+      'Contact committee or check Samaj office details';
+
+  @override
+  String get homeBhavanTitle => 'Samaj Bhavan & Vadi, Thorala';
+
+  @override
+  String get homeBhavanSubtitle => 'Home for community events & unity';
+
+  @override
+  String get editProfile => 'Edit Profile';
+
+  @override
+  String get fullName => 'Full Name';
+
+  @override
+  String get mobileNumber => 'Mobile Number';
+
+  @override
+  String get villageName => 'Village';
+
+  @override
+  String get bloodGroupOptional => 'Blood Group (Optional)';
+
+  @override
+  String get emailOptional => 'Email (Optional)';
+
+  @override
+  String get photoUrlOptional => 'Profile Photo URL (Optional)';
+
+  @override
+  String get profileUpdated => 'Profile updated successfully';
+
+  @override
+  String get myAccountSection => 'My Account';
+
+  @override
+  String get myBookings => 'My Bookings';
+
+  @override
+  String get myBookingsSubtitle => 'View or request Vadi bookings';
+
+  @override
+  String get familyMembers => 'Family Members';
+
+  @override
+  String get familyMembersSubtitle => 'Add and manage your family list';
+
+  @override
+  String get addBooking => 'Add Booking Request';
+
+  @override
+  String get bookingPurpose => 'Event / Purpose';
+
+  @override
+  String get hallSectionLabel => 'Hall / Section';
+
+  @override
+  String get bookingStatusConfirmed => 'Confirmed';
+
+  @override
+  String get bookingStatusPending => 'Pending';
+
+  @override
+  String get noBookingsYet => 'No bookings added yet';
+
+  @override
+  String get addFamilyMember => 'Add Family Member';
+
+  @override
+  String get relationLabel => 'Relation (e.g. Spouse, Son, Father)';
+
+  @override
+  String get noFamilyMembersYet => 'No family members added yet';
+
+  @override
+  String get notificationsSection => 'Notifications';
+
+  @override
+  String get allNotifications => 'All Notifications';
+
+  @override
+  String get allNotificationsSub => 'Turn all app notifications on or off';
+
+  @override
+  String get eventNotifications => 'Event Alerts';
+
+  @override
+  String get noticeNotifications => 'Samaj Notices';
+
+  @override
+  String get bookingNotifications => 'Booking Updates';
+
+  @override
+  String get fontSizeSection => 'Font Size';
+
+  @override
+  String get fontScaleSmall => 'Small';
+
+  @override
+  String get fontScaleNormal => 'Normal';
+
+  @override
+  String get fontScaleLarge => 'Large';
+
+  @override
+  String get fontScaleExtraLarge => 'Extra Large';
+
+  @override
+  String get fontPreviewText =>
+      'Shree Lauva Patel Samaj Thorala — Easy to read text';
+
+  @override
+  String get appMoreSection => 'App & Legal';
+
+  @override
+  String get shareApp => 'Share App';
+
+  @override
+  String get shareAppSub => 'Invite Samaj families to join the app';
+
+  @override
+  String get shareAppMessage =>
+      'Download the official Shree Lauva Patel Samaj Thorala app for community news, events, Vadi booking, and transparent donation updates.';
+
+  @override
+  String get copiedToClipboard => 'Invite message copied to clipboard';
+
+  @override
+  String get rateApp => 'Rate App';
+
+  @override
+  String get rateAppSub => 'Share your feedback with the committee';
+
+  @override
+  String get rateAppQuestion => 'How was your experience with our Samaj app?';
+
+  @override
+  String get thankYouRating => 'Thank you for your rating!';
+
+  @override
+  String get submit => 'Submit';
+
+  @override
+  String get privacyPolicy => 'Privacy Policy';
+
+  @override
+  String get privacyPolicySub => 'How your data & privacy are protected';
+
+  @override
+  String get privacyPolicyUpdated => 'Last updated: December 2026';
+
+  @override
+  String get privacyPolicyContent =>
+      '1. Personal Profile Data:\nYour name, mobile number, village, optional blood group, optional email, and family member entries are stored safely on your own device.\n\n2. Community Data & Security:\nEvents, notices, Vadi details, donations, and accounts are served securely through Google Firebase. Members can browse freely without mandatory login.\n\n3. External Actions:\nCall, WhatsApp, and Google Maps buttons only launch standard apps on your device when tapped by you.\n\n4. Questions:\nFor any privacy or account query, please reach out through the Contact Us section.';
+
+  @override
+  String get notificationsNew => 'New';
+
+  @override
+  String get notificationsEarlier => 'Earlier';
+
+  @override
+  String get markAllRead => 'Mark all read';
+
+  @override
+  String get allCaughtUpTitle => 'You are all caught up';
+
+  @override
+  String get noEarlierNotifications => 'No earlier notifications yet';
+
+  @override
+  String get viewEarlierNotifications => 'View Earlier';
+
+  @override
+  String get allMarkedReadSnack => 'All notifications marked as read';
 }

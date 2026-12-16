@@ -4,7 +4,6 @@ import 'package:flutter/material.dart';
 import '../../core/constants/app_colors.dart';
 import '../../l10n/app_localizations.dart';
 import '../../services/auth_service.dart';
-import '../../widgets/language_switch_button.dart';
 import 'admin_dashboard_screen.dart';
 
 /// Screen 12: Admin Login using Firebase Email/Password + `admins` collection check.
@@ -108,7 +107,6 @@ class _AdminLoginScreenState extends State<AdminLoginScreen> {
     return Scaffold(
       appBar: AppBar(
         title: Text(l10n.adminLogin),
-        actions: const [LanguageSwitchButton()],
       ),
       body: _checkingSession
           ? const Center(child: CircularProgressIndicator())

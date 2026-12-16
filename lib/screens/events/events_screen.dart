@@ -8,7 +8,6 @@ import '../../models/event_model.dart';
 import '../../providers/locale_provider.dart';
 import '../../services/firestore_service.dart';
 import '../../widgets/empty_state_widget.dart';
-import '../../widgets/language_switch_button.dart';
 import '../../widgets/samaj_network_image.dart';
 import '../../widgets/shimmer_loading.dart';
 
@@ -94,7 +93,6 @@ class EventsScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text(l10n.events),
-        actions: const [LanguageSwitchButton()],
       ),
       body: content,
     );
@@ -242,7 +240,6 @@ class EventDetailScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text(l10n.eventDetails),
-        actions: const [LanguageSwitchButton()],
       ),
       body: ListView(
         padding: const EdgeInsets.all(16),

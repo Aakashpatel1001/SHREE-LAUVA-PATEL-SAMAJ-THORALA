@@ -937,6 +937,402 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Notices'**
   String get manageNotices;
+
+  /// No description provided for @booking.
+  ///
+  /// In en, this message translates to:
+  /// **'Booking'**
+  String get booking;
+
+  /// No description provided for @profile.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile'**
+  String get profile;
+
+  /// No description provided for @communitySections.
+  ///
+  /// In en, this message translates to:
+  /// **'All Samaj Options'**
+  String get communitySections;
+
+  /// No description provided for @latestNews.
+  ///
+  /// In en, this message translates to:
+  /// **'Latest News & Notices'**
+  String get latestNews;
+
+  /// No description provided for @quickServices.
+  ///
+  /// In en, this message translates to:
+  /// **'Quick Access'**
+  String get quickServices;
+
+  /// No description provided for @newBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'NEW'**
+  String get newBadge;
+
+  /// No description provided for @samajHighlights.
+  ///
+  /// In en, this message translates to:
+  /// **'Community Highlights'**
+  String get samajHighlights;
+
+  /// No description provided for @needHelpTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Need Vadi Booking or Help?'**
+  String get needHelpTitle;
+
+  /// No description provided for @needHelpSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact committee or check Samaj office details'**
+  String get needHelpSubtitle;
+
+  /// No description provided for @homeBhavanTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Samaj Bhavan & Vadi, Thorala'**
+  String get homeBhavanTitle;
+
+  /// No description provided for @homeBhavanSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Home for community events & unity'**
+  String get homeBhavanSubtitle;
+
+  /// No description provided for @editProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit Profile'**
+  String get editProfile;
+
+  /// No description provided for @fullName.
+  ///
+  /// In en, this message translates to:
+  /// **'Full Name'**
+  String get fullName;
+
+  /// No description provided for @mobileNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Mobile Number'**
+  String get mobileNumber;
+
+  /// No description provided for @villageName.
+  ///
+  /// In en, this message translates to:
+  /// **'Village'**
+  String get villageName;
+
+  /// No description provided for @bloodGroupOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Blood Group (Optional)'**
+  String get bloodGroupOptional;
+
+  /// No description provided for @emailOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Email (Optional)'**
+  String get emailOptional;
+
+  /// No description provided for @photoUrlOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile Photo URL (Optional)'**
+  String get photoUrlOptional;
+
+  /// No description provided for @profileUpdated.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile updated successfully'**
+  String get profileUpdated;
+
+  /// No description provided for @myAccountSection.
+  ///
+  /// In en, this message translates to:
+  /// **'My Account'**
+  String get myAccountSection;
+
+  /// No description provided for @myBookings.
+  ///
+  /// In en, this message translates to:
+  /// **'My Bookings'**
+  String get myBookings;
+
+  /// No description provided for @myBookingsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'View or request Vadi bookings'**
+  String get myBookingsSubtitle;
+
+  /// No description provided for @familyMembers.
+  ///
+  /// In en, this message translates to:
+  /// **'Family Members'**
+  String get familyMembers;
+
+  /// No description provided for @familyMembersSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Add and manage your family list'**
+  String get familyMembersSubtitle;
+
+  /// No description provided for @addBooking.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Booking Request'**
+  String get addBooking;
+
+  /// No description provided for @bookingPurpose.
+  ///
+  /// In en, this message translates to:
+  /// **'Event / Purpose'**
+  String get bookingPurpose;
+
+  /// No description provided for @hallSectionLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Hall / Section'**
+  String get hallSectionLabel;
+
+  /// No description provided for @bookingStatusConfirmed.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirmed'**
+  String get bookingStatusConfirmed;
+
+  /// No description provided for @bookingStatusPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Pending'**
+  String get bookingStatusPending;
+
+  /// No description provided for @noBookingsYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No bookings added yet'**
+  String get noBookingsYet;
+
+  /// No description provided for @addFamilyMember.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Family Member'**
+  String get addFamilyMember;
+
+  /// No description provided for @relationLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Relation (e.g. Spouse, Son, Father)'**
+  String get relationLabel;
+
+  /// No description provided for @noFamilyMembersYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No family members added yet'**
+  String get noFamilyMembersYet;
+
+  /// No description provided for @notificationsSection.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications'**
+  String get notificationsSection;
+
+  /// No description provided for @allNotifications.
+  ///
+  /// In en, this message translates to:
+  /// **'All Notifications'**
+  String get allNotifications;
+
+  /// No description provided for @allNotificationsSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn all app notifications on or off'**
+  String get allNotificationsSub;
+
+  /// No description provided for @eventNotifications.
+  ///
+  /// In en, this message translates to:
+  /// **'Event Alerts'**
+  String get eventNotifications;
+
+  /// No description provided for @noticeNotifications.
+  ///
+  /// In en, this message translates to:
+  /// **'Samaj Notices'**
+  String get noticeNotifications;
+
+  /// No description provided for @bookingNotifications.
+  ///
+  /// In en, this message translates to:
+  /// **'Booking Updates'**
+  String get bookingNotifications;
+
+  /// No description provided for @fontSizeSection.
+  ///
+  /// In en, this message translates to:
+  /// **'Font Size'**
+  String get fontSizeSection;
+
+  /// No description provided for @fontScaleSmall.
+  ///
+  /// In en, this message translates to:
+  /// **'Small'**
+  String get fontScaleSmall;
+
+  /// No description provided for @fontScaleNormal.
+  ///
+  /// In en, this message translates to:
+  /// **'Normal'**
+  String get fontScaleNormal;
+
+  /// No description provided for @fontScaleLarge.
+  ///
+  /// In en, this message translates to:
+  /// **'Large'**
+  String get fontScaleLarge;
+
+  /// No description provided for @fontScaleExtraLarge.
+  ///
+  /// In en, this message translates to:
+  /// **'Extra Large'**
+  String get fontScaleExtraLarge;
+
+  /// No description provided for @fontPreviewText.
+  ///
+  /// In en, this message translates to:
+  /// **'Shree Lauva Patel Samaj Thorala — Easy to read text'**
+  String get fontPreviewText;
+
+  /// No description provided for @appMoreSection.
+  ///
+  /// In en, this message translates to:
+  /// **'App & Legal'**
+  String get appMoreSection;
+
+  /// No description provided for @shareApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Share App'**
+  String get shareApp;
+
+  /// No description provided for @shareAppSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Invite Samaj families to join the app'**
+  String get shareAppSub;
+
+  /// No description provided for @shareAppMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Download the official Shree Lauva Patel Samaj Thorala app for community news, events, Vadi booking, and transparent donation updates.'**
+  String get shareAppMessage;
+
+  /// No description provided for @copiedToClipboard.
+  ///
+  /// In en, this message translates to:
+  /// **'Invite message copied to clipboard'**
+  String get copiedToClipboard;
+
+  /// No description provided for @rateApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Rate App'**
+  String get rateApp;
+
+  /// No description provided for @rateAppSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Share your feedback with the committee'**
+  String get rateAppSub;
+
+  /// No description provided for @rateAppQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'How was your experience with our Samaj app?'**
+  String get rateAppQuestion;
+
+  /// No description provided for @thankYouRating.
+  ///
+  /// In en, this message translates to:
+  /// **'Thank you for your rating!'**
+  String get thankYouRating;
+
+  /// No description provided for @submit.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit'**
+  String get submit;
+
+  /// No description provided for @privacyPolicy.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy Policy'**
+  String get privacyPolicy;
+
+  /// No description provided for @privacyPolicySub.
+  ///
+  /// In en, this message translates to:
+  /// **'How your data & privacy are protected'**
+  String get privacyPolicySub;
+
+  /// No description provided for @privacyPolicyUpdated.
+  ///
+  /// In en, this message translates to:
+  /// **'Last updated: December 2026'**
+  String get privacyPolicyUpdated;
+
+  /// No description provided for @privacyPolicyContent.
+  ///
+  /// In en, this message translates to:
+  /// **'1. Personal Profile Data:\nYour name, mobile number, village, optional blood group, optional email, and family member entries are stored safely on your own device.\n\n2. Community Data & Security:\nEvents, notices, Vadi details, donations, and accounts are served securely through Google Firebase. Members can browse freely without mandatory login.\n\n3. External Actions:\nCall, WhatsApp, and Google Maps buttons only launch standard apps on your device when tapped by you.\n\n4. Questions:\nFor any privacy or account query, please reach out through the Contact Us section.'**
+  String get privacyPolicyContent;
+
+  /// No description provided for @notificationsNew.
+  ///
+  /// In en, this message translates to:
+  /// **'New'**
+  String get notificationsNew;
+
+  /// No description provided for @notificationsEarlier.
+  ///
+  /// In en, this message translates to:
+  /// **'Earlier'**
+  String get notificationsEarlier;
+
+  /// No description provided for @markAllRead.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark all read'**
+  String get markAllRead;
+
+  /// No description provided for @allCaughtUpTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'You are all caught up'**
+  String get allCaughtUpTitle;
+
+  /// No description provided for @noEarlierNotifications.
+  ///
+  /// In en, this message translates to:
+  /// **'No earlier notifications yet'**
+  String get noEarlierNotifications;
+
+  /// No description provided for @viewEarlierNotifications.
+  ///
+  /// In en, this message translates to:
+  /// **'View Earlier'**
+  String get viewEarlierNotifications;
+
+  /// No description provided for @allMarkedReadSnack.
+  ///
+  /// In en, this message translates to:
+  /// **'All notifications marked as read'**
+  String get allMarkedReadSnack;
 }
 
 class _AppLocalizationsDelegate

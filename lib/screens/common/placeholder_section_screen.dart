@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 
 import '../../core/constants/app_colors.dart';
 import '../../l10n/app_localizations.dart';
-import '../../widgets/language_switch_button.dart';
 
 /// Temporary screen for sections that will be built in Steps 5 and 6.
 class PlaceholderSectionScreen extends StatelessWidget {
@@ -61,7 +60,6 @@ class PlaceholderSectionScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text(title),
-        actions: const [LanguageSwitchButton()],
       ),
       body: body,
     );
